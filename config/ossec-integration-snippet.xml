@@ -1,0 +1,8 @@
+<!-- Add inside <ossec_config> in /var/ossec/etc/ossec.conf -->
+<integration>
+  <name>custom-llm-triage</name>
+  <api_key>http://<OLLAMA_HOST_IP>:11434</api_key>
+  <hook_url>https://discord.com/api/webhooks/<WEBHOOK_ID>/<WEBHOOK_TOKEN></hook_url>
+  <level>10</level>
+  <alert_format>json</alert_format>
+</integration>

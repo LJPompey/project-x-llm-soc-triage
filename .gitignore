@@ -1,0 +1,16 @@
+# Secrets & local configs
+.env
+*.local
+ossec.conf
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Temporary alert payloads & live logs
+/tmp/
+*.log
+*.alert
+!samples/*.jsonl
