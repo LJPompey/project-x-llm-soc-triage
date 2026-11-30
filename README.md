@@ -5,8 +5,14 @@
 ![Ollama](https://img.shields.io/badge/Ollama-llama3.1:8b-000000)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Medium](https://img.shields.io/badge/Medium-Technical%20Walkthrough-000000?logo=medium&logoColor=white)](YOUR_SOC_TRIAGE_MEDIUM_URL)
 
 A zero-cloud-egress Tier-1 SOC alert triage pipeline integrating **Wazuh SIEM**, a local **Ollama (`llama3.1:8b`)** inference server, and **Discord** for real-time analyst enrichment. High-severity alerts (Level 10+) are sanitized against log-based prompt injection, triaged locally for root cause, MITRE ATT&CK mapping, false-positive likelihood, and containment steps, recorded to an immutable JSONL audit trail, and delivered as color-coded Discord Rich Embeds.
+
+## Technical Write-Up
+
+Read the full architecture breakdown, prompt-injection defense walkthrough, and validation results on Medium:
+**[Building a Zero-Cloud-Egress AI SOC Triage Pipeline with Wazuh, Local Ollama, and Prompt-Injection Guardrails](https://medium.com/@pompey.lamont01/building-a-zero-cloud-egress-ai-soc-triage-pipeline-with-wazuh-local-ollama-and-prompt-injection-67f768d701d0?sharedUserId=pompey.lamont01)**
 
 ---
 
